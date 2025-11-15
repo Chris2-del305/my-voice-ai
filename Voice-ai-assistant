@@ -200,7 +200,7 @@
             } else if (text.includes('how are you')) {
                 response = "I'm doing great! 😊 Thanks for asking!";
             } else if (text.includes('your name')) {
-                response = "I'm your Voice AI Assistant! Call me chriswats.";
+                response = "I'm your Voice AI Assistant! Call me Alex.";
             } else if (text.includes('thank')) {
                 response = "You're welcome! 😊";
             } else if (text.includes('bye')) {
